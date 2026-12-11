@@ -1,5 +1,6 @@
 from customtkinter import *
 from PIL import Image
+from main import MainWindow
 
 class AuthWindow(CTk):
     def __init__(self):
@@ -104,8 +105,8 @@ class AuthWindow(CTk):
             ).pack()
             return
         self.destroy()
-        # window = MainWindow(username, server, port)
-        # window.mainloop()
+        window = MainWindow(username, server, port)
+        window.mainloop()
 
 window = AuthWindow()
 window.mainloop()
